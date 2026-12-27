@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Chronos Atlas 2126 — Tüm Dünya Simülasyonu">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04070e" />
+      <stop offset="55%" stop-color="#071121" />
+      <stop offset="100%" stop-color="#091b33" />
+    </linearGradient>
+    <radialGradient id="globeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#0ea5e9" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#04070e" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <clipPath id="globeClip">
+      <circle cx="980" cy="175" r="142" />
+    </clipPath>
+  </defs>
+
+  <!-- Deep space obsidian background -->
+  <rect width="1280" height="340" fill="url(#bgGrad)" rx="16" />
+
+  <!-- Subtle starfield -->
+  <g fill="#e2e8f0" opacity="0.55">
+    <circle cx="64" cy="48" r="1.1" />
+    <circle cx="142" cy="276" r="1" />
+    <circle cx="290" cy="42" r="1.4" opacity="0.7" />
+    <circle cx="430" cy="295" r="1" />
+    <circle cx="520" cy="64" r="1.2" opacity="0.65" />
+    <circle cx="640" cy="260" r="1" />
+    <circle cx="715" cy="88" r="1.5" fill="#bae6fd" />
+    <circle cx="770" cy="300" r="1" />
+    <circle cx="1165" cy="54" r="1.3" fill="#fef3c7" />
+    <circle cx="1215" cy="240" r="1.1" />
+    <circle cx="1192" cy="118" r="1" opacity="0.5" />
+    <circle cx="842" cy="44" r="1.1" opacity="0.55" />
+  </g>
+
+  <!-- Wireframe globe atmosphere glow -->
+  <circle cx="980" cy="175" r="198" fill="url(#globeGlow)" />
+
+  <!-- Outer orbital ring arcs -->
+  <ellipse cx="980" cy="175" rx="225" ry="62" transform="rotate(-14 980 175)" fill="none" stroke="rgba(56,189,248,0.22)" stroke-width="1.2" stroke-dasharray="5 6" />
+  <ellipse cx="980" cy="175" rx="188" ry="48" transform="rotate(18 980 175)" fill="none" stroke="rgba(16,185,129,0.2)" stroke-width="1" />
+
+  <!-- Wireframe globe core -->
+  <circle cx="980" cy="175" r="142" fill="#050e1f" stroke="rgba(56,189,248,0.48)" stroke-width="1.6" />
+  <g clip-path="url(#globeClip)" fill="none" stroke="rgba(56,189,248,0.2)" stroke-width="1">
+    <!-- Latitudes -->
+    <ellipse cx="980" cy="95" rx="115" ry="18" />
+    <ellipse cx="980" cy="135" rx="136" ry="22" />
+    <ellipse cx="980" cy="175" rx="142" ry="24" stroke="rgba(56,189,248,0.34)" />
+    <ellipse cx="980" cy="215" rx="136" ry="22" />
+    <ellipse cx="980" cy="255" rx="115" ry="18" />
+    <!-- Longitudes -->
+    <ellipse cx="980" cy="175" rx="34" ry="142" />
+    <ellipse cx="980" cy="175" rx="72" ry="142" />
+    <ellipse cx="980" cy="175" rx="108" ry="142" />
+    <line x1="980" y1="33" x2="980" y2="317" />
+    <!-- Stylized continental silhouettes -->
+    <path d="M902 126 C920 105, 956 108, 974 122 C988 134, 1020 120, 1044 134 C1058 144, 1068 172, 1042 182 C1022 190, 996 172, 978 184 C962 195, 964 234, 944 246 C922 252, 916 210, 922 188 C908 172, 888 148, 902 126 Z" fill="rgba(16,185,129,0.22)" stroke="rgba(16,185,129,0.52)" stroke-width="1.2" />
+    <path d="M846 164 C862 146, 886 154, 884 180 C882 206, 868 232, 850 228 C836 222, 834 180, 846 164 Z" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.45)" stroke-width="1" />
+    <path d="M1058 212 C1074 202, 1098 208, 1096 228 C1094 244, 1070 246, 1058 232 Z" fill="rgba(245,158,11,0.18)" stroke="rgba(245,158,11,0.5)" stroke-width="1" />
+  </g>
+
+  <!-- Glowing telemetry arcs & nodes -->
+  <path d="M915 152 Q960 112 1030 144" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="4 3" opacity="0.88" />
+  <path d="M948 164 Q995 198 1068 220" fill="none" stroke="#10b981" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.82" />
+  <circle cx="915" cy="152" r="4.5" fill="#38bdf8" />
+  <circle cx="915" cy="152" r="9" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.55" />
+  <circle cx="1030" cy="144" r="4" fill="#f59e0b" />
+  <circle cx="948" cy="164" r="4" fill="#10b981" />
+  <circle cx="1068" cy="220" r="3.8" fill="#f43f5e" />
+  <circle cx="1175" cy="138" r="5" fill="#f59e0b" opacity="0.9" />
+  <circle cx="1175" cy="138" r="10" fill="none" stroke="#f59e0b" stroke-width="1" opacity="0.45" />
+
+  <!-- Thin telemetry frame border -->
+  <rect x="14" y="14" width="1252" height="312" rx="12" fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="1" />
+  <rect x="14" y="14" width="380" height="2" rx="1" fill="url(#accentBar)" opacity="0.85" />
+
+  <!-- Left typography block -->
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif">
+    <text x="68" y="88" font-size="11.5" font-weight="600" letter-spacing="3.2" fill="#38bdf8">OBSIDIAN GEOSPATIAL TELEMETRY · 2026 — 2126</text>
+    <text x="68" y="154" font-size="54" font-weight="800" letter-spacing="2.5" fill="#f1f5f9">CHRONOS</text>
+    <text x="68" y="210" font-size="54" font-weight="800" letter-spacing="2.5" fill="#cbd5e1">ATLAS <tspan fill="#38bdf8">2126</tspan></text>
+    <text x="68" y="248" font-size="16" font-weight="400" letter-spacing="0.4" fill="#94a3b8">Tüm Dünyanın 100 Yıllık Jeopolitik, İklimsel ve Teknolojik Simülasyonu</text>
+  </g>
+
+  <!-- Minimal bottom telemetry chips -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    <rect x="68" y="272" width="118" height="28" rx="6" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.34)" />
+    <text x="127" y="290" text-anchor="middle" fill="#7dd3fc">11 ZAMAN DURAĞI</text>
+
+    <rect x="198" y="272" width="136" height="28" rx="6" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.34)" />
+    <text x="266" y="290" text-anchor="middle" fill="#6ee7b7">241/241 %100 KAPSAMA</text>
+
+    <rect x="346" y="272" width="128" height="28" rx="6" fill="rgba(245,158,11,0.12)" stroke="rgba(245,158,11,0.34)" />
+    <text x="410" y="290" text-anchor="middle" fill="#fcd34d">17 BÖLÜNME + 5 UZAY</text>
+
+    <rect x="486" y="272" width="140" height="28" rx="6" fill="rgba(244,63,94,0.11)" stroke="rgba(244,63,94,0.32)" />
+    <text x="556" y="290" text-anchor="middle" fill="#fda4af">53+10 ANOMALİ &amp; GİZLİ</text>
+  </g>
+</svg>
